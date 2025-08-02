@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hancy Shah - Video Editor & Content Creator</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>Hancy Shah</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="theme-toggle">
+                <button id="theme-toggle-btn" class="theme-btn">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="parallax-bg"></div>
+        <div class="hero-content">
+            <div class="profile-container">
+                <img src="https://yt3.googleusercontent.com/3ilqtZphQM8YdxptVpztf7M8Zh1Nxk4DKNWDX-d1p63XiTv67i63byctq9gOsq6OS6nSvClixA=s160-c-k-c0x00ffffff-no-rj" alt="Hancy Shah" class="profile-image">
+            </div>
+            <h1 class="hero-title">Hi, I'm <span class="highlight">Hancy Shah</span></h1>
+            <p class="hero-subtitle">Video Editor & Content Creator</p>
+            <p class="hero-age">25 Years Old</p>
+            <div class="floating-elements">
+                <div class="floating-element floating-1"></div>
+                <div class="floating-element floating-2"></div>
+                <div class="floating-element floating-3"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Passionate video editor bringing stories to life</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>I'm a dedicated video editor with a passion for creating compelling visual narratives. With expertise in industry-leading software and a keen eye for detail, I transform raw footage into engaging content across multiple platforms.</p>
+                    <p>My work spans tech reviews, lifestyle vlogs, and gaming content, reaching thousands of viewers across my YouTube channels. I believe in the power of storytelling through visual media and strive to create content that resonates with audiences.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="parallax-bg-2"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Expertise</h2>
+                <p class="section-subtitle">Professional tools I master</p>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Adobe Premiere Pro</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="95%"></div>
+                    </div>
+                    <span class="skill-percentage">95%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-film"></i>
+                    </div>
+                    <h3>DaVinci Resolve</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="90%"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-magic"></i>
+                    </div>
+                    <h3>Adobe After Effects</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="85%"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+                <div class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Adobe Photoshop</h3>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-width="80%"></div>
+                    </div>
+                    <span class="skill-percentage">80%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">YouTube Channels</h2>
+                <p class="section-subtitle">My content creation platforms</p>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="card-content">
+                        <img src="https://yt3.googleusercontent.com/0GJqpT5Kard9DRJSog_nid9YNnwMxPZET_p67lvVPg2UcLkxFbuKmht-dR-6Xjfw4vLrdZ6kJQ=s160-c-k-c0x00ffffff-no-rj" alt="HancyShah Channel" class="channel-icon">
+                        <h3>HancyShah</h3>
+                        <p class="channel-category">Technology</p>
+                        <p>Tech reviews and tutorials</p>
+                        <div class="subscriber-count">10.2K Subscribers</div>
+                        <a href="https://youtube.com/@hancyshah" target="_blank" class="btn btn--primary">
+                            <i class="fab fa-youtube"></i> Visit Channel
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-content">
+                        <img src="https://yt3.googleusercontent.com/Vah-N_221HPoSZ9iDnyoVUH1tN0iSCHABbO6WZKi-LvyPQVdwUEFGCdZ3mtI39bQt044s7buVy0=s160-c-k-c0x00ffffff-no-rj" alt="HancyVlogs Channel" class="channel-icon">
+                        <h3>HancyVlogs</h3>
+                        <p class="channel-category">Lifestyle</p>
+                        <p>Personal vlogs and lifestyle content</p>
+                        <div class="subscriber-count">5.8K Subscribers</div>
+                        <a href="https://youtube.com/@hancyvlogs" target="_blank" class="btn btn--primary">
+                            <i class="fab fa-youtube"></i> Visit Channel
+                        </a>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="card-content">
+                        <img src="https://yt3.googleusercontent.com/3ilqtZphQM8YdxptVpztf7M8Zh1Nxk4DKNWDX-d1p63XiTv67i63byctq9gOsq6OS6nSvClixA=s160-c-k-c0x00ffffff-no-rj" alt="HancyGG Channel" class="channel-icon">
+                        <h3>HancyGG</h3>
+                        <p class="channel-category">Gaming</p>
+                        <p>Gaming videos and live streams</p>
+                        <div class="subscriber-count">3.1K Subscribers</div>
+                        <a href="https://youtube.com/@hancygg" target="_blank" class="btn btn--primary">
+                            <i class="fab fa-youtube"></i> Visit Channel
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="parallax-bg-3"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-subtitle">Let's connect and collaborate</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:itshancyshah@gmail.com">itshancyshah@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-instagram"></i>
+                        <div>
+                            <h4>Instagram</h4>
+                            <a href="https://instagram.com/_hancyshah" target="_blank">@_hancyshah</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fab fa-discord"></i>
+                        <div>
+                            <h4>Discord Server</h4>
+                            <a href="https://discord.gg/hancyshah" target="_blank">Join Community</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
